@@ -1,0 +1,48 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: kleag
+Label: guitarix (kleag)
+Suite: trixie
+Codename: trixie
+Date: Tue, 29 Dec 2026 21:39:12 UTC
+Architectures: amd64 arm64 armhf
+Components: main
+Description: guitarix packages built from github.com/kleag/guitarix
+MD5Sum:
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-amd64/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 main/binary-amd64/Packages.gz
+ 71908f5eb52d72cea2e6c2e5dc8db5a1 158 main/binary-amd64/Release
+ dfe1b3a8e89f60103bafe8bf62d0f011 2046 main/binary-arm64/Packages
+ 8b7c2cf9dc5a87b57548b9240af80fde 1007 main/binary-arm64/Packages.gz
+ 9fd982b4f0d5e0be47ca0c64a9a24066 158 main/binary-arm64/Release
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-armhf/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 main/binary-armhf/Packages.gz
+ 0750252af041a01463f6d59ce3a72bbc 158 main/binary-armhf/Release
+SHA1:
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-amd64/Packages.gz
+ b0da316ee321ce8dd6490842d664c67fee3558f4 158 main/binary-amd64/Release
+ d84ad1dadec2f1db5f171e2d0e97b24976b70f4d 2046 main/binary-arm64/Packages
+ 6036164c948973f4e5624c936744c0c8e0b6e15f 1007 main/binary-arm64/Packages.gz
+ 04d5aa9f80d73da367666ccb3b9de96799272d7b 158 main/binary-arm64/Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-armhf/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-armhf/Packages.gz
+ 2c24d781b5b018fa128b189c0273a92c14ce29ea 158 main/binary-armhf/Release
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-amd64/Packages.gz
+ fb695471c4cea965864a5b93d0857201accac6fba18760047b285305a34dec0c 158 main/binary-amd64/Release
+ 622c090b832ee67ed5fe53b071cc20666c82c4c5048ee4891dc18da26c247ae6 2046 main/binary-arm64/Packages
+ a6bc7109ab60cba7e6e6f7322527643202c75885c852a1efc141561bba78b87b 1007 main/binary-arm64/Packages.gz
+ 2639e173c262e3e4ae41b0c071d1d83c1db31515f6ba5e2b5215368ded722b8f 158 main/binary-arm64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-armhf/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-armhf/Packages.gz
+ cfb4e3c7ef26bc0a29cdaa25f2bd3310247a684a5482899c8355a3357b05552b 158 main/binary-armhf/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRHDUn/PujhOo3NBf09A87tgyJDpAUCazQogAAKCRA9A87tgyJD
+pCNYAP9ustCh1H36ZSXx6bUDJXOQ0+pCWHQPT0IjE9JUyvcfJwEAtrR+qtXHL6WT
+AGrjImk0X8fWw07xGzXe48I5YUz93go=
+=NcST
+-----END PGP SIGNATURE-----

@@ -1,0 +1,38 @@
+Origin: kleag
+Label: guitarix (kleag)
+Suite: bookworm
+Codename: bookworm
+Date: Tue, 29 Dec 2026 21:39:12 UTC
+Architectures: amd64 arm64 armhf
+Components: main
+Description: guitarix packages built from github.com/kleag/guitarix
+MD5Sum:
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-amd64/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 main/binary-amd64/Packages.gz
+ 258acfa95aa82358c8ba14245ae6e144 160 main/binary-amd64/Release
+ 29535f8ad3f8d3a90d90656db6ae0031 2042 main/binary-arm64/Packages
+ 41fcffe10a082417f542341bd422e1c0 1010 main/binary-arm64/Packages.gz
+ 1cab13e36ed2c5682630779e7c4593d1 160 main/binary-arm64/Release
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-armhf/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 main/binary-armhf/Packages.gz
+ 52a169ffc9738dcad579c25512350027 160 main/binary-armhf/Release
+SHA1:
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-amd64/Packages.gz
+ 0e28dff5eb36c6a7f7bd535a773ab0e9dc6b5c3f 160 main/binary-amd64/Release
+ 7ebb614941edd4e4b65dca214b2601d87cab4ac0 2042 main/binary-arm64/Packages
+ 9f0bc562f91a3d021a6144bca61312b9edd861d7 1010 main/binary-arm64/Packages.gz
+ 2470ed420b47999eecca77a48b65a06184a66ce1 160 main/binary-arm64/Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-armhf/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-armhf/Packages.gz
+ 98a7db49691fd72ab2695bbabd74ab2751e0bab5 160 main/binary-armhf/Release
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-amd64/Packages.gz
+ bf5b529606ac6fd5fae36b17d72ebcba75a3fddd183ad323bbe9c634f0d0810b 160 main/binary-amd64/Release
+ 8e685152f2deac7ec95c2ca5c8bea43e6551d006a84ce10e49a5f3693065da6d 2042 main/binary-arm64/Packages
+ 868e715f5eb7ac95d5ff0d28b7f449505860276b69f47bad339cf7326a310050 1010 main/binary-arm64/Packages.gz
+ 7ee4dd48f50562aadcb79ed43f32aa5f126e264dc213bf887b29d76bdae03853 160 main/binary-arm64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-armhf/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-armhf/Packages.gz
+ 35a69c0b65a7c507dabe04ed21611efddea4192cdeb23b053b8fb09d0e51024a 160 main/binary-armhf/Release
