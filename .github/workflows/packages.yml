@@ -1,7 +1,7 @@
 name: Packages
 
 # Builds guitarix .debs for this desktop (Ubuntu 26.04, amd64) and the
-# Raspberry Pi (Pi OS bookworm, arm64), then publishes them as a signed apt
+# Raspberry Pi (Pi OS bookworm and trixie, arm64), then publishes them as a signed apt
 # repository on GitHub Pages (gh-pages branch).
 
 on:
@@ -23,6 +23,9 @@ jobs:
             runner: ubuntu-24.04
           - suite: bookworm
             image: debian:bookworm
+            runner: ubuntu-24.04-arm
+          - suite: trixie
+            image: debian:trixie
             runner: ubuntu-24.04-arm
     runs-on: ${{ matrix.runner }}
     container: ${{ matrix.image }}
